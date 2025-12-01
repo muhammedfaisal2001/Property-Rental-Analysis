@@ -1,12 +1,12 @@
-#Rental Property Data Analysis
+# Rental Property Data Analysis
 
-##Project Overview
+## Project Overview
 
 - This project focuses on analyzing rental property listings dataset from Bangladesh.
 
 - The goal is to clean the dataset, handle missing values, standardize column formats, categorize key variables, and extract meaningful insights using Exploratory Data Analysis (EDA) and visualizations.
 
-###This project helps to understand:
+### This project helps to understand:
 
 - Which property features influence rental prices?
 
@@ -14,7 +14,7 @@
 
 - Price categorization and distribution across regions
 
-##Key Project Tasks
+## Key Project Tasks
 
 - Data Loading and Inspection
 - Handling Missing & Duplicate Values
@@ -25,7 +25,7 @@
 - Statistical Analysis & Visualizations
 - Business Insights & Recommendations
 
-##Insights Summary
+## Insights Summary
 
 - Larger and better-furnished properties have higher rental prices
 
